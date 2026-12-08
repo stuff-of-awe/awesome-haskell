@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 name: Collection catalogue
 on:
   pull_request:

@@ -685,6 +685,7 @@ You a Haskell] - Video lectures to accompany the book "`Learn You a
 Haskell for Great Good!`"
 * https://github.com/andys8/awesome-haskell-videos[Awesome Haskell
 Videos] - Curated list of Haskell talks and tutorials
+// hypatia: allow-next-line uuid/external -- IHP Casts assigned this episode identifier in its public URL.
 * https://ihpcasts.com/ShowEpisode?episodeId=ab384647-3665-4a36-b5e5-e05fea6c2288[IHP
 Casts] Learn to build type-safe web apps with Haskell and IHP
 
