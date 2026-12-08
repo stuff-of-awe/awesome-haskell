@@ -4,24 +4,24 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/catalogue-content.yml':
-        - 'actions/checkout@v7.0.1'
-        - 'stuff-of-awe/.github@incident/17-catalogue-content'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+        - 'stuff-of-awe/.github@77f151763ff9addffbe4609acfdcecc6bb717221'
     '.github/workflows/governance.yml': []
     '.github/workflows/hypatia-scan.yml': []
     '.github/workflows/label-triage.yml': []
     '.github/workflows/labels.yml': []
     '.github/workflows/pages.yml':
-        - 'actions/checkout@v7.0.1'
-        - 'actions/deploy-pages@v4.0.5'
-        - 'actions/upload-pages-artifact@v5.0.0'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+        - 'actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e'
+        - 'actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9'
     '.github/workflows/secret-scanner.yml': []
 dependencies:
-    'actions/checkout@v7.0.1':
+    'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1':
         ref: 'v7.0.1'
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'actions/deploy-pages@v4.0.5':
+    'actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e':
         ref: 'v4.0.5'
         commit: 'sha1-d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e'
         owner_id: 44036562
@@ -31,7 +31,7 @@ dependencies:
         commit: 'sha1-bbbca2ddaa5d8feaa63e36b76fdaad77386f024f'
         owner_id: 44036562
         repo_id: 192625955
-    'actions/upload-pages-artifact@v5.0.0':
+    'actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9':
         ref: 'v5.0.0'
         commit: 'sha1-fc324d3547104276b827a68afc52ff2a11cc49c9'
         owner_id: 44036562
@@ -43,7 +43,7 @@ dependencies:
         commit: 'sha1-da908477b5db94c10ffce8cfea9f2b3b9d5db687'
         owner_id: 53965732
         repo_id: 202020219
-    'stuff-of-awe/.github@incident/17-catalogue-content':
+    'stuff-of-awe/.github@77f151763ff9addffbe4609acfdcecc6bb717221':
         ref: 'incident/17-catalogue-content'
         commit: 'sha1-77f151763ff9addffbe4609acfdcecc6bb717221'
         owner_id: 341696571
