@@ -6,7 +6,7 @@ require 'yaml'
 # Configuration regression tests: no remote workflow or credentials are needed.
 class SecretScannerTest < Minitest::Test
     WORKFLOW_PATH = File.expand_path('../.github/workflows/secret-scanner.yml', __dir__)
-    SCANNER = 'hyperpolymath/standards/.github/workflows/secret-scanner-reusable.yml'.freeze
+    SCANNER = 'metadatastician/standards/.github/workflows/secret-scanner-reusable.yml'.freeze
 
     def setup
         @workflow = YAML.safe_load(File.read(WORKFLOW_PATH))
