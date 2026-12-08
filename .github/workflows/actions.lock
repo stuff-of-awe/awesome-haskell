@@ -3,6 +3,9 @@
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
 workflows:
+    '.github/workflows/catalogue-content.yml':
+        - 'actions/checkout@v7.0.1'
+        - 'stuff-of-awe/.github@77f151763ff9addffbe4609acfdcecc6bb717221'
     '.github/workflows/governance.yml': []
     '.github/workflows/hypatia-scan.yml': []
     '.github/workflows/label-triage.yml': []
@@ -35,3 +38,15 @@ dependencies:
         repo_id: 496012378
         uses:
             - 'actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f'
+    'julia-actions/setup-julia@da908477b5db94c10ffce8cfea9f2b3b9d5db687':
+        ref: 'v3.0.3'
+        commit: 'sha1-da908477b5db94c10ffce8cfea9f2b3b9d5db687'
+        owner_id: 53965732
+        repo_id: 202020219
+    'stuff-of-awe/.github@77f151763ff9addffbe4609acfdcecc6bb717221':
+        ref: '77f151763ff9addffbe4609acfdcecc6bb717221'
+        commit: 'sha1-77f151763ff9addffbe4609acfdcecc6bb717221'
+        owner_id: 341696571
+        repo_id: 1440380085
+        uses:
+            - 'julia-actions/setup-julia@da908477b5db94c10ffce8cfea9f2b3b9d5db687'
