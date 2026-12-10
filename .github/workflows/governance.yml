@@ -14,8 +14,35 @@ permissions:
 
 jobs:
   governance:
-    uses: hyperpolymath/standards/.github/workflows/governance-reusable.yml@571cc734cd69fb846032ec77a662aa8ee4fc32cd
+    uses: metadatastician/standards/.github/workflows/governance-reusable.yml@06c0ac204a15c71ae109ca070d530a659e6f731b
     permissions:
       actions: read
       contents: read
       security-events: write
+
+  catalogue-allowlist:
+    name: Enforce workflow allowlist
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check out the governance policy
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: metadatastician/standards
+          ref: 06c0ac204a15c71ae109ca070d530a659e6f731b
+          path: .standards-policy
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/check-allowed-actions.sh
+            /rhodium-standard-repositories/actions-allowlist/allowed-actions.json
+      - name: Reject workflow references outside the pinned allowlist
+        run: |
+          bash .standards-policy/scripts/check-allowed-actions.sh \
+            .standards-policy/rhodium-standard-repositories/actions-allowlist/allowed-actions.json \
+            .github/workflows
