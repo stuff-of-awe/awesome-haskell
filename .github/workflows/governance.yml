@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   governance:
-    uses: metadatastician/standards/.github/workflows/governance-reusable.yml@06c0ac204a15c71ae109ca070d530a659e6f731b
+    uses: metadatastician/standards/.github/workflows/governance-reusable.yml@796d773b5b87524394490bdf38255f50e3ee3aae
     permissions:
       actions: read
       contents: read
@@ -34,7 +34,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: metadatastician/standards
-          ref: 06c0ac204a15c71ae109ca070d530a659e6f731b
+          ref: 796d773b5b87524394490bdf38255f50e3ee3aae
           path: .standards-policy
           persist-credentials: false
           sparse-checkout-cone-mode: false
